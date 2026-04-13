@@ -1,0 +1,26 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Secrets (ne pas commiter les infos sensibles)
+.env
+.env.local
+secrets.json
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.bak
+
+# Node/Python (si utilisé)
+node_modules/
+__pycache__/
+*.pyc
